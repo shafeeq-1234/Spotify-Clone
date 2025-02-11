@@ -1,0 +1,66 @@
+.border{
+    border: 2px solid red;
+    margin: 3px;
+}
+
+.flex{
+    display: flex;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.items-center{
+    align-items: center;
+}
+
+.bg-black{
+    background-color: black;
+    color: white;
+}
+
+.bg-grey{
+    background-color: #121212;
+}
+
+.rounded{
+    border-radius: 7px;
+}
+
+.m5{
+    margin: 5px;
+}
+
+.p10{
+    padding: 10px;
+}
+
+.invert{
+    filter: invert();
+}
+
+.g10{
+    gap: 10px;
+}
+
+/* General scrollbar styles */
+::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  /* Scrollbar track */
+  ::-webkit-scrollbar-track {
+    background: #222;
+  }
+  
+  /* Scrollbar thumb */
+  ::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 10px;
+  }
+  
+  /* Scrollbar thumb hover */
+  ::-webkit-scrollbar-thumb:hover {
+    background: #777;
+  }
